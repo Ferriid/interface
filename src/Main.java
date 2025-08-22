@@ -8,17 +8,16 @@ public class Main {
         Rental bike = new BikeRental(bmw, "Farid");
         Rental car = new CarRental(audi, "Amin");
 
-         processRent(car);
+        processRent(car);
         processRent(bike);
 
     }
 
-    public static void processRent (Rental rental) {
+    public static void processRent(Rental rental) {
         rental.rentAnAuto();
         if (rental instanceof Secure) {
             System.out.println("Your auto is secure ");
-        }
-        else {
+        } else {
             System.out.println("Your auto not secure");
         }
     }
