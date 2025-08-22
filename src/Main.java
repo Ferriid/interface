@@ -1,12 +1,25 @@
-import java.lang.invoke.VarHandle;
 
 public class Main {
     public static void main(String[] args) {
 
-    Vehicle vehicle = new Vehicle("bmw", "5");
-    Rental rental = new BikeRental(vehicle, "Farid");
+        Vehicle bmw = new Vehicle("bmw", "5");
+        Vehicle audi = new Vehicle("audi", "7");
 
+        Rental bike = new BikeRental(bmw, "Farid");
+        Rental car = new CarRental(audi, "Amin");
 
-        rental.processRental();
-}
+         processRent(car);
+        processRent(bike);
+
+    }
+
+    public static void processRent (Rental rental) {
+        rental.rentAnAuto();
+        if (rental instanceof Secure) {
+            System.out.println("Your auto is secure ");
+        }
+        else {
+            System.out.println("Your auto not secure");
+        }
+    }
 }

@@ -5,13 +5,12 @@ public class CarRental extends Rental implements Info, Secure{
 
     @Override
     public void rentAnAuto() {
-
+        System.out.println("You rent a car..");
+        printReceipt();
     }
     public void printReceipt() {
-        System.out.println(vehicle+", " + renterName);
+
+        System.out.println(vehicle.getModel()+", " +vehicle.getId() +" - " + renterName);
     }
-    @Override
-    public void processRental() {
-        System.out.println("You rent a car");
-    }
+
 }

@@ -14,4 +14,23 @@ public class Vehicle {
 
     }
 
+    public String getId() {
+        return id;
+    }
+
+    public Vehicle setId(String id) {
+        this.id = id;
+        return this;
+    }
+
+    public String getModel() {
+        return model;
+    }
+
+    public Vehicle setModel(String model) {
+        this.model = model;
+        return this;
+    }
+
+
 }

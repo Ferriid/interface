@@ -11,7 +11,7 @@ public abstract class Rental {
         this.renterName = renterName;
     }
 
-    public abstract void processRental();
+
 
 
 }
